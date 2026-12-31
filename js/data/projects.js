@@ -240,7 +240,7 @@ window.portfolioProjects = [
     "id": "connect-talent-cio",
     "title": "Connect Talent CIO Website",
     "role": "Front-end Developer",
-    "period": "Jul 2025 - Aug 2025",
+    "period": "Jul 2026 - Aug 2026",
     "location": "Salford, England, United Kingdom",
     "category": "fullstack",
     "image": "assets/images/project_connect_talent.png",
